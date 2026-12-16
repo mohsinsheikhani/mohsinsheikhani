@@ -28,9 +28,9 @@ I build AI agents and RAG systems, evaluated before they ship, including systems
 - **Model Selection** (LiteLLM gateway): **15x lower** cost per correct answer across 5 models. Also caught a spend loop that would have cost **100x** more.
 - **Semantic Caching** (Redis, FastAPI): P95 time to first token dropped from **3.2s to 1.3s** on repeat queries.
 
-- ## 🚀 Recent Work
+## 🚀 Recent Work
 
-- **Governed AML Triage Agent** (LangGraph, Temporal, OpenFGA, LiteLLM, Bedrock AgentCore): drafts the first review of an anti-money-laundering alert for a fictional UAE bank. An investigator decides, and closing an alert needs a second approver. Every record the draft cites is checked to exist, personal data is masked before the model call, data stays in one AWS region, and one command stops the agent. Open source, synthetic data.
+- **[Governed AML Triage Agent](https://github.com/mohsinsheikhani/governed-aml-triage-agent)** (LangGraph, Temporal, OpenFGA, LiteLLM, Bedrock AgentCore): drafts the first review of an anti-money-laundering alert for a fictional UAE bank. An investigator decides, and closing an alert needs a second approver. Every record the draft cites is checked to exist, personal data is masked before the model call, data stays in one AWS region, and one command stops the agent. Open source, synthetic data.
 
 ## ✍️ Published Articles
 
