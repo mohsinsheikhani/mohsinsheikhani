@@ -6,7 +6,7 @@
 
 **AI Engineer · AWS Community Builder**
 
-I build AI agents and RAG systems that are tested before they ship, and cost you can forecast before the invoice.
+I build AI agents and RAG systems, evaluated before they ship, including systems that handle regulated data.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohsin-sheikhani)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imohsinsheikhani@gmail.com)
