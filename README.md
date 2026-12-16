@@ -12,7 +12,7 @@ I build AI agents and RAG systems, evaluated before they ship, including systems
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:imohsinsheikhani@gmail.com)
 ![AWS Community Builder](https://img.shields.io/badge/AWS%20Community%20Builder-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
-`5 years backend & cloud`  ·  `1.5 years production LLM systems`  ·  `Evals gate every merge`
+`5 years backend & cloud` |  `1.5 years production LLM systems`  |  `Evals gate every merge`
 
 </div>
 
