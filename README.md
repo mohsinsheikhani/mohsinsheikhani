@@ -80,7 +80,7 @@ I build AI agents and RAG systems, evaluated before they ship, including systems
 ## 📫 Reach Me
 **Email:** imohsinsheikhani@gmail.com  ·  **LinkedIn:** [mohsin-sheikhani](https://www.linkedin.com/in/mohsin-sheikhani)
 
-🌱 Building agents or RAG systems and hitting the messy parts (evals, memory, cost, multi-tenancy)? Happy to compare notes. DMs open.
+🌱 If you're building AI systems where mistakes are costly, in banking, healthcare or similar, I'm happy to compare notes.. DMs open.
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:20BFAE,45:12506B,100:0B1A3A&height=100&section=footer"/>
