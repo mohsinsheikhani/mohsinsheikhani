@@ -20,7 +20,7 @@ I build AI agents and RAG systems, evaluated before they ship, including systems
 
 ## 🚀 Recent Work
 
-- **[Governed AML Triage Agent](https://github.com/mohsinsheikhani/governed-aml-triage-agent)** (LangGraph, Temporal, OpenFGA, LiteLLM, Bedrock AgentCore): drafts the first review of an anti-money-laundering alert for a fictional UAE bank. An investigator decides, and closing an alert needs a second approver. Every record the draft cites is checked to exist, personal data is masked before the model call, data stays in one AWS region, and one command stops the agent. Open source, synthetic data.
+- **[Governed AML Triage Agent](https://github.com/mohsinsheikhani/governed-aml-triage-agent)** (LangGraph, Temporal, OpenFGA, LiteLLM, Bedrock AgentCore): drafts the first review of an **anti-money-laundering alert** for a fictional UAE bank. An investigator decides, and closing an alert needs a second approver. Every record the draft cites is checked to exist, personal data is masked before the model call, data stays in one AWS region, and one command stops the agent. Open source, synthetic data.
 
 ## 🚀 Flagship Work
 *(client systems, described without client names)*
